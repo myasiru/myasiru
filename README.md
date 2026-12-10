@@ -1,8 +1,10 @@
-# Hi there, I'm Mustafa Y. Uslu 👋
+# Hi there, I'm Mustafa Yasir Uslu 👋
 
-### 🧪 ISTQB Certified QA Automation Engineer
+### 🧪 ISTQB Certified QA Automation Engineer | Playwright • Selenium • API Testing
 
-I am a Quality Assurance Automation Engineer with **5+ years of experience** delivering high-quality software across **Web, Mobile (iOS & Android), and API** platforms. Specialized in building scalable test automation frameworks using **Playwright (TypeScript)**, **Selenium (Java)**, and **Appium**, with a focus on E-Commerce, HR-Tech, and EdTech domains.
+QA Automation Engineer with **5+ years of experience** in E-commerce, HR-Tech, and EdTech. I build **Playwright (TypeScript)** and **Selenium (Java)** test frameworks, API test suites, and CI pipelines. Currently at BoxCommerce.
+
+📍 Çanakkale, Türkiye · Open to remote and hybrid
 
 ---
 
@@ -41,52 +43,41 @@ I am a Quality Assurance Automation Engineer with **5+ years of experience** del
 
 ---
 
-### 🚀 Featured Test Automation Projects
+### 🚀 Featured Projects
 
-#### 1. 🛍️ [SauceDemo Hybrid (UI + API) Test Automation Framework](https://github.com/myasiru/saucedemo-playwright-hybrid-framework)
-> A production-grade Hybrid Test Automation Framework built with **Playwright & TypeScript**.
+Personal portfolio projects built against public demo sites.
 
-- **Key Highlights & Architecture:**
-  - **Fast API Login Bypass:** Accelerates UI test execution by injecting session cookies via API context.
-  - **Page Object Model (POM) + BasePage:** Scalable inheritance structure for maximum code reusability.
-  - **Component Pattern:** Isolated reusable UI components (`NavbarComponent`, `FilterComponent`).
-  - **Comprehensive API Suite:** Integrated with ReqRes API covering positive, negative, and edge cases.
-  - **CI/CD Integration:** Parallel execution via GitHub Actions with HTML artifact reporting.
- 
-#### 2. 🛍️ [Automation Exercise Playwright BDD Framework](https://github.com/myasiru/automation-exercise-playwright-bdd)
-> An enterprise-grade Web UI Test Automation Framework built with **Playwright, TypeScript & Cucumber BDD**.
+#### 1. 📱 [Appium Mobile Test Framework (Java, Cucumber BDD)](https://github.com/myasiru/saucelabs-appium-java-bdd)
+> Mobile test framework for the SauceLabs demo app, built with **Appium 2.x, Java 21 & Cucumber BDD**.
 
-- **Key Highlights & Architecture:**
-  - **Cucumber BDD Architecture:** Gherkin-based test scenario structure powered by `@cucumber/cucumber`.
-  - **Page Object Model (POM) + BasePage:** Robust inheritance setup managed via a centralized `globalPagesSetup.ts`.
-  - **Lifecycle & Traceability:** Integrated `globalHooks.ts` for context setup, failure screenshots, and Playwright Trace Viewer.
-  - **Multi-Environment Management:** Single `.env` loader supporting dynamic configuration parsing for DEV, UAT, and PROD.
-  - **CI/CD Integration:** Automated GitHub Actions pipeline executing `@smoke` and `@regression` suites with HTML report generation.
- 
-#### 3. 📱 [SauceLabs Mobile Test Automation Framework](https://github.com/myasiru/saucelabs-appium-java-bdd)
-> An enterprise-grade Cross-Platform Mobile Test Automation Framework built with **Appium 2.x, Java 21 & Cucumber BDD**.
+- Android execution with UiAutomator2 (iOS XCUITest capabilities configured, not yet run on a device)
+- `ThreadLocal` driver factory
+- Gherkin scenarios with JUnit 5 Platform Suite and tag filtering (`@smoke`, `@regression`)
+- Page Object Model with a centralized configuration reader
+- Cucumber `@After` hooks for failure screenshots, with SLF4J/Logback logging
 
-- **Key Highlights & Architecture:**
-  - **Cross-Platform Support:** Native execution architecture for both **Android (UiAutomator2)** and **iOS (XCUITest)** devices.
-  - **Thread-Safe Driver Factory:** Scalable `ThreadLocal` Singleton driver management enabling safe parallel execution.
-  - **Cucumber BDD & JUnit 5:** Business-readable Gherkin scenarios integrated with JUnit 5 Platform Suite and tag-based filtering (`@smoke`, `@regression`).
-  - **Page Object Model (POM):** Modular screen objects and centralized configuration reader for high maintainability.
-  - **Lifecycle & Reporting:** Cucumber `@After` failure screenshot hooks and structured execution logging via SLF4J/Logback.
+#### 2. 🛍️ [Playwright + TypeScript Hybrid (UI + API) Framework](https://github.com/myasiru/saucedemo-playwright-hybrid-framework)
+> Hybrid framework for SauceDemo (UI) and ReqRes (API), built with **Playwright & TypeScript**.
+
+- API login bypass: injects session cookies through the API context to skip UI login steps
+- Page Object Model with BasePage inheritance and reusable components (`NavbarComponent`, `FilterComponent`)
+- API suite with positive, negative, and edge-case scenarios
+- GitHub Actions pipeline with parallel execution and HTML report artifacts
+
+#### 3. 🛍️ [Playwright + TypeScript BDD Framework (automationexercise.com)](https://github.com/myasiru/automation-exercise-playwright-bdd)
+> Web UI test framework built with **Playwright, TypeScript & Cucumber BDD**.
+
+- 12 Gherkin scenarios across Home, Login/Signup, and Products (`@smoke`, `@regression`)
+- Page Object Model with BasePage inheritance and a central `PageManager`
+- Hooks for tracing, failure screenshots, and ad-request blocking
+- GitHub Actions pipeline running smoke then regression suites, with HTML report, trace, and screenshot artifacts
 
 ---
 
-### 🎓 Certifications & Education
+### 🎓 Certifications
 
-- 📜 **ISTQB Certified Tester Foundation Level (CTFL)** – *2023*
-- 🏆 **Insider One QA Bootcamp** – *Insider One (Mar 2026 – Apr 2026)*
-
----
-
-### 📊 GitHub Activity & Highlights
-
-| Metric | Details |
-| :--- | :--- |
-| 💼 **Total Contributions** | **2,000+** Commits & Code Reviews |
+- 📜 **[ISTQB Certified Tester Foundation Level (CTFL)](https://app.diplomasafe.com/en-US/certificates/d29825f2aeabdd1291c832e3dcb51d8afd5910742)** – *2023*
+- 🏆 **Insider One QA Automation Bootcamp** – *Insider One, 2026*
 
 ---
 
