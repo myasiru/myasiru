@@ -77,6 +77,7 @@ Personal portfolio projects built against public demo sites.
 ### 🎓 Certifications
 
 - 📜 **[ISTQB Certified Tester Foundation Level (CTFL)](https://app.diplomasafe.com/en-US/certificates/d29825f2aeabdd1291c832e3dcb51d8afd5910742)** – *2023*
+- 🤖 **[ISTQB® Certified Tester Generative AI (CT-GenAI)](https://app.diplomasafe.com/en-US/certificates/dc5cbf4a5596dbf0fbb2a0ac168dba41b43ce3829)** – *Dec 2026*
 - 🏆 **Insider One QA Automation Bootcamp** – *Insider One, 2026*
 
 ---
